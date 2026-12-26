@@ -22,7 +22,7 @@ export interface TimeZoneResponse {
     /**
      * The IANA time zone identifier for the coordinates, or null if none applies (for example, open ocean).
      */
-    timeZone?: string | null;
+    timeZone?: string | null | undefined;
 }
 
 /**
@@ -46,8 +46,8 @@ export function TimeZoneResponseFromJSONTyped(json: any, ignoreDiscriminator: bo
     };
 }
 
-export function TimeZoneResponseToJSON(json: any): TimeZoneResponse {
-    return TimeZoneResponseToJSONTyped(json, false);
+export function TimeZoneResponseToJSON(value?: TimeZoneResponse | null): any {
+    return TimeZoneResponseToJSONTyped(value, false);
 }
 
 export function TimeZoneResponseToJSONTyped(value?: TimeZoneResponse | null, ignoreDiscriminator: boolean = false): any {

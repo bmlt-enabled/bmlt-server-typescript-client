@@ -38,6 +38,7 @@ export * from './TimeZoneRequest';
 export * from './TimeZoneResponse';
 export * from './Token';
 export * from './TokenCredentials';
+export * from './TooManyRequestsError';
 export * from './User';
 export * from './UserBase';
 export * from './UserCreate';

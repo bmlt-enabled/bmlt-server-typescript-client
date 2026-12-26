@@ -53,8 +53,8 @@ export function ValidationErrorFromJSONTyped(json: any, ignoreDiscriminator: boo
     };
 }
 
-export function ValidationErrorToJSON(json: any): ValidationError {
-    return ValidationErrorToJSONTyped(json, false);
+export function ValidationErrorToJSON(value?: ValidationError | null): any {
+    return ValidationErrorToJSONTyped(value, false);
 }
 
 export function ValidationErrorToJSONTyped(value?: ValidationError | null, ignoreDiscriminator: boolean = false): any {

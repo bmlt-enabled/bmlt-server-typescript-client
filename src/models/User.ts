@@ -50,7 +50,7 @@ export interface User {
     /**
      * 
      */
-    lastLoginAt?: Date | null;
+    lastLoginAt?: Date | null | undefined;
 }
 
 /**
@@ -88,8 +88,8 @@ export function UserFromJSONTyped(json: any, ignoreDiscriminator: boolean): User
     };
 }
 
-export function UserToJSON(json: any): User {
-    return UserToJSONTyped(json, false);
+export function UserToJSON(value?: User | null): any {
+    return UserToJSONTyped(value, false);
 }
 
 export function UserToJSONTyped(value?: User | null, ignoreDiscriminator: boolean = false): any {

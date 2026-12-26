@@ -30,11 +30,11 @@ export interface FormatUpdate {
     /**
      * 
      */
-    worldId?: string;
+    worldId?: string | undefined;
     /**
      * 
      */
-    type?: string;
+    type?: string | undefined;
     /**
      * 
      */
@@ -65,8 +65,8 @@ export function FormatUpdateFromJSONTyped(json: any, ignoreDiscriminator: boolea
     };
 }
 
-export function FormatUpdateToJSON(json: any): FormatUpdate {
-    return FormatUpdateToJSONTyped(json, false);
+export function FormatUpdateToJSON(value?: FormatUpdate | null): any {
+    return FormatUpdateToJSONTyped(value, false);
 }
 
 export function FormatUpdateToJSONTyped(value?: FormatUpdate | null, ignoreDiscriminator: boolean = false): any {

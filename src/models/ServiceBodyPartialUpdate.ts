@@ -22,47 +22,47 @@ export interface ServiceBodyPartialUpdate {
     /**
      * 
      */
-    parentId?: number | null;
+    parentId?: number | null | undefined;
     /**
      * 
      */
-    name?: string;
+    name?: string | undefined;
     /**
      * 
      */
-    description?: string;
+    description?: string | undefined;
     /**
      * 
      */
-    type?: string;
+    type?: string | undefined;
     /**
      * 
      */
-    adminUserId?: number;
+    adminUserId?: number | undefined;
     /**
      * 
      */
-    assignedUserIds?: Array<number>;
+    assignedUserIds?: Array<number> | undefined;
     /**
      * 
      */
-    url?: string;
+    url?: string | undefined;
     /**
      * 
      */
-    helpline?: string;
+    helpline?: string | undefined;
     /**
      * 
      */
-    meetingUpdateUrl?: string | null;
+    meetingUpdateUrl?: string | null | undefined;
     /**
      * 
      */
-    email?: string;
+    email?: string | undefined;
     /**
      * 
      */
-    worldId?: string;
+    worldId?: string | undefined;
 }
 
 /**
@@ -96,8 +96,8 @@ export function ServiceBodyPartialUpdateFromJSONTyped(json: any, ignoreDiscrimin
     };
 }
 
-export function ServiceBodyPartialUpdateToJSON(json: any): ServiceBodyPartialUpdate {
-    return ServiceBodyPartialUpdateToJSONTyped(json, false);
+export function ServiceBodyPartialUpdateToJSON(value?: ServiceBodyPartialUpdate | null): any {
+    return ServiceBodyPartialUpdateToJSONTyped(value, false);
 }
 
 export function ServiceBodyPartialUpdateToJSONTyped(value?: ServiceBodyPartialUpdate | null, ignoreDiscriminator: boolean = false): any {

@@ -30,27 +30,27 @@ export interface RootServerBase {
     /**
      * 
      */
-    sourceId?: number;
+    sourceId?: number | undefined;
     /**
      * 
      */
-    name?: string;
+    name?: string | undefined;
     /**
      * 
      */
-    url?: string;
+    url?: string | undefined;
     /**
      * 
      */
-    statistics?: RootServerBaseStatistics;
+    statistics?: RootServerBaseStatistics | undefined;
     /**
      * 
      */
-    serverInfo?: string;
+    serverInfo?: string | undefined;
     /**
      * 
      */
-    lastSuccessfulImport?: Date;
+    lastSuccessfulImport?: Date | undefined;
 }
 
 /**
@@ -79,8 +79,8 @@ export function RootServerBaseFromJSONTyped(json: any, ignoreDiscriminator: bool
     };
 }
 
-export function RootServerBaseToJSON(json: any): RootServerBase {
-    return RootServerBaseToJSONTyped(json, false);
+export function RootServerBaseToJSON(value?: RootServerBase | null): any {
+    return RootServerBaseToJSONTyped(value, false);
 }
 
 export function RootServerBaseToJSONTyped(value?: RootServerBase | null, ignoreDiscriminator: boolean = false): any {

@@ -71,8 +71,8 @@ export function RootServerBaseStatisticsMeetingsFromJSONTyped(json: any, ignoreD
     };
 }
 
-export function RootServerBaseStatisticsMeetingsToJSON(json: any): RootServerBaseStatisticsMeetings {
-    return RootServerBaseStatisticsMeetingsToJSONTyped(json, false);
+export function RootServerBaseStatisticsMeetingsToJSON(value?: RootServerBaseStatisticsMeetings | null): any {
+    return RootServerBaseStatisticsMeetingsToJSONTyped(value, false);
 }
 
 export function RootServerBaseStatisticsMeetingsToJSONTyped(value?: RootServerBaseStatisticsMeetings | null, ignoreDiscriminator: boolean = false): any {

@@ -46,23 +46,23 @@ export interface ServiceBodyCreate {
     /**
      * 
      */
-    url?: string;
+    url?: string | undefined;
     /**
      * 
      */
-    helpline?: string;
+    helpline?: string | undefined;
     /**
      * 
      */
-    meetingUpdateUrl?: string | null;
+    meetingUpdateUrl?: string | null | undefined;
     /**
      * 
      */
-    email?: string;
+    email?: string | undefined;
     /**
      * 
      */
-    worldId?: string;
+    worldId?: string | undefined;
 }
 
 /**
@@ -102,8 +102,8 @@ export function ServiceBodyCreateFromJSONTyped(json: any, ignoreDiscriminator: b
     };
 }
 
-export function ServiceBodyCreateToJSON(json: any): ServiceBodyCreate {
-    return ServiceBodyCreateToJSONTyped(json, false);
+export function ServiceBodyCreateToJSON(value?: ServiceBodyCreate | null): any {
+    return ServiceBodyCreateToJSONTyped(value, false);
 }
 
 export function ServiceBodyCreateToJSONTyped(value?: ServiceBodyCreate | null, ignoreDiscriminator: boolean = false): any {

@@ -65,8 +65,8 @@ export function RootServerBaseStatisticsServiceBodiesFromJSONTyped(json: any, ig
     };
 }
 
-export function RootServerBaseStatisticsServiceBodiesToJSON(json: any): RootServerBaseStatisticsServiceBodies {
-    return RootServerBaseStatisticsServiceBodiesToJSONTyped(json, false);
+export function RootServerBaseStatisticsServiceBodiesToJSON(value?: RootServerBaseStatisticsServiceBodies | null): any {
+    return RootServerBaseStatisticsServiceBodiesToJSONTyped(value, false);
 }
 
 export function RootServerBaseStatisticsServiceBodiesToJSONTyped(value?: RootServerBaseStatisticsServiceBodies | null, ignoreDiscriminator: boolean = false): any {

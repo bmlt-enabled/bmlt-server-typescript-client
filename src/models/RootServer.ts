@@ -42,11 +42,11 @@ export interface RootServer {
     /**
      * 
      */
-    statistics?: RootServerBaseStatistics;
+    statistics?: RootServerBaseStatistics | undefined;
     /**
      * 
      */
-    serverInfo?: string;
+    serverInfo?: string | undefined;
     /**
      * 
      */
@@ -89,8 +89,8 @@ export function RootServerFromJSONTyped(json: any, ignoreDiscriminator: boolean)
     };
 }
 
-export function RootServerToJSON(json: any): RootServer {
-    return RootServerToJSONTyped(json, false);
+export function RootServerToJSON(value?: RootServer | null): any {
+    return RootServerToJSONTyped(value, false);
 }
 
 export function RootServerToJSONTyped(value?: RootServer | null, ignoreDiscriminator: boolean = false): any {

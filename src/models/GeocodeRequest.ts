@@ -47,8 +47,8 @@ export function GeocodeRequestFromJSONTyped(json: any, ignoreDiscriminator: bool
     };
 }
 
-export function GeocodeRequestToJSON(json: any): GeocodeRequest {
-    return GeocodeRequestToJSONTyped(json, false);
+export function GeocodeRequestToJSON(value?: GeocodeRequest | null): any {
+    return GeocodeRequestToJSONTyped(value, false);
 }
 
 export function GeocodeRequestToJSONTyped(value?: GeocodeRequest | null, ignoreDiscriminator: boolean = false): any {

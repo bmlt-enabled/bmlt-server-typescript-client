@@ -53,8 +53,8 @@ export function TimeZoneRequestFromJSONTyped(json: any, ignoreDiscriminator: boo
     };
 }
 
-export function TimeZoneRequestToJSON(json: any): TimeZoneRequest {
-    return TimeZoneRequestToJSONTyped(json, false);
+export function TimeZoneRequestToJSON(value?: TimeZoneRequest | null): any {
+    return TimeZoneRequestToJSONTyped(value, false);
 }
 
 export function TimeZoneRequestToJSONTyped(value?: TimeZoneRequest | null, ignoreDiscriminator: boolean = false): any {

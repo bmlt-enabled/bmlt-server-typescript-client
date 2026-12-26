@@ -59,8 +59,8 @@ export function ServiceBodyEditorFromJSONTyped(json: any, ignoreDiscriminator: b
     };
 }
 
-export function ServiceBodyEditorToJSON(json: any): ServiceBodyEditor {
-    return ServiceBodyEditorToJSONTyped(json, false);
+export function ServiceBodyEditorToJSON(value?: ServiceBodyEditor | null): any {
+    return ServiceBodyEditorToJSONTyped(value, false);
 }
 
 export function ServiceBodyEditorToJSONTyped(value?: ServiceBodyEditor | null, ignoreDiscriminator: boolean = false): any {

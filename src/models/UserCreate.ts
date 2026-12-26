@@ -34,15 +34,15 @@ export interface UserCreate {
     /**
      * 
      */
-    description?: string;
+    description?: string | undefined;
     /**
      * 
      */
-    email?: string;
+    email?: string | undefined;
     /**
      * 
      */
-    ownerId?: number;
+    ownerId?: number | undefined;
     /**
      * 
      */
@@ -80,8 +80,8 @@ export function UserCreateFromJSONTyped(json: any, ignoreDiscriminator: boolean)
     };
 }
 
-export function UserCreateToJSON(json: any): UserCreate {
-    return UserCreateToJSONTyped(json, false);
+export function UserCreateToJSON(value?: UserCreate | null): any {
+    return UserCreateToJSONTyped(value, false);
 }
 
 export function UserCreateToJSONTyped(value?: UserCreate | null, ignoreDiscriminator: boolean = false): any {

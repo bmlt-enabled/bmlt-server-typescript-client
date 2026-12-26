@@ -46,23 +46,23 @@ export interface ServiceBodyUpdate {
     /**
      * 
      */
-    url?: string;
+    url?: string | undefined;
     /**
      * 
      */
-    helpline?: string;
+    helpline?: string | undefined;
     /**
      * 
      */
-    meetingUpdateUrl?: string | null;
+    meetingUpdateUrl?: string | null | undefined;
     /**
      * 
      */
-    email?: string;
+    email?: string | undefined;
     /**
      * 
      */
-    worldId?: string;
+    worldId?: string | undefined;
 }
 
 /**
@@ -102,8 +102,8 @@ export function ServiceBodyUpdateFromJSONTyped(json: any, ignoreDiscriminator: b
     };
 }
 
-export function ServiceBodyUpdateToJSON(json: any): ServiceBodyUpdate {
-    return ServiceBodyUpdateToJSONTyped(json, false);
+export function ServiceBodyUpdateToJSON(value?: ServiceBodyUpdate | null): any {
+    return ServiceBodyUpdateToJSONTyped(value, false);
 }
 
 export function ServiceBodyUpdateToJSONTyped(value?: ServiceBodyUpdate | null, ignoreDiscriminator: boolean = false): any {

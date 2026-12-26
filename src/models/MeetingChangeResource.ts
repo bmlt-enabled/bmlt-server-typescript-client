@@ -22,19 +22,19 @@ export interface MeetingChangeResource {
     /**
      * Human-readable date and time.
      */
-    dateString?: string;
+    dateString?: string | undefined;
     /**
      * Name of the user who made the change.
      */
-    userName?: string;
+    userName?: string | undefined;
     /**
      * Name of the service body related to the meeting.
      */
-    serviceBodyName?: string;
+    serviceBodyName?: string | undefined;
     /**
      * List of details about the changes.
      */
-    details?: Array<string>;
+    details?: Array<string> | undefined;
 }
 
 /**
@@ -61,8 +61,8 @@ export function MeetingChangeResourceFromJSONTyped(json: any, ignoreDiscriminato
     };
 }
 
-export function MeetingChangeResourceToJSON(json: any): MeetingChangeResource {
-    return MeetingChangeResourceToJSONTyped(json, false);
+export function MeetingChangeResourceToJSON(value?: MeetingChangeResource | null): any {
+    return MeetingChangeResourceToJSONTyped(value, false);
 }
 
 export function MeetingChangeResourceToJSONTyped(value?: MeetingChangeResource | null, ignoreDiscriminator: boolean = false): any {

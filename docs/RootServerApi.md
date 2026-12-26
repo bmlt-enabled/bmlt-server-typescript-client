@@ -238,6 +238,7 @@ No authorization required
 | **401** | Returns when credentials are incorrect. |  -  |
 | **403** | Returns when unauthorized. |  -  |
 | **422** | Validation error. |  -  |
+| **429** | Returns when there have been too many failed login attempts. |  -  |
 
 [[Back to top]](#) [[Back to API list]](../README.md#api-endpoints) [[Back to Model list]](../README.md#models) [[Back to README]](../README.md)
 

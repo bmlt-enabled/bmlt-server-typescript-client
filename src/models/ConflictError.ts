@@ -47,8 +47,8 @@ export function ConflictErrorFromJSONTyped(json: any, ignoreDiscriminator: boole
     };
 }
 
-export function ConflictErrorToJSON(json: any): ConflictError {
-    return ConflictErrorToJSONTyped(json, false);
+export function ConflictErrorToJSON(value?: ConflictError | null): any {
+    return ConflictErrorToJSONTyped(value, false);
 }
 
 export function ConflictErrorToJSONTyped(value?: ConflictError | null, ignoreDiscriminator: boolean = false): any {

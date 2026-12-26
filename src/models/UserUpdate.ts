@@ -34,19 +34,19 @@ export interface UserUpdate {
     /**
      * 
      */
-    description?: string;
+    description?: string | undefined;
     /**
      * 
      */
-    email?: string;
+    email?: string | undefined;
     /**
      * 
      */
-    ownerId?: number;
+    ownerId?: number | undefined;
     /**
      * 
      */
-    password?: string;
+    password?: string | undefined;
 }
 
 /**
@@ -79,8 +79,8 @@ export function UserUpdateFromJSONTyped(json: any, ignoreDiscriminator: boolean)
     };
 }
 
-export function UserUpdateToJSON(json: any): UserUpdate {
-    return UserUpdateToJSONTyped(json, false);
+export function UserUpdateToJSON(value?: UserUpdate | null): any {
+    return UserUpdateToJSONTyped(value, false);
 }
 
 export function UserUpdateToJSONTyped(value?: UserUpdate | null, ignoreDiscriminator: boolean = false): any {

@@ -22,47 +22,47 @@ export interface ServiceBodyBase {
     /**
      * 
      */
-    parentId?: number | null;
+    parentId?: number | null | undefined;
     /**
      * 
      */
-    name?: string;
+    name?: string | undefined;
     /**
      * 
      */
-    description?: string;
+    description?: string | undefined;
     /**
      * 
      */
-    type?: string;
+    type?: string | undefined;
     /**
      * 
      */
-    adminUserId?: number;
+    adminUserId?: number | undefined;
     /**
      * 
      */
-    assignedUserIds?: Array<number>;
+    assignedUserIds?: Array<number> | undefined;
     /**
      * 
      */
-    url?: string;
+    url?: string | undefined;
     /**
      * 
      */
-    helpline?: string;
+    helpline?: string | undefined;
     /**
      * 
      */
-    meetingUpdateUrl?: string | null;
+    meetingUpdateUrl?: string | null | undefined;
     /**
      * 
      */
-    email?: string;
+    email?: string | undefined;
     /**
      * 
      */
-    worldId?: string;
+    worldId?: string | undefined;
 }
 
 /**
@@ -96,8 +96,8 @@ export function ServiceBodyBaseFromJSONTyped(json: any, ignoreDiscriminator: boo
     };
 }
 
-export function ServiceBodyBaseToJSON(json: any): ServiceBodyBase {
-    return ServiceBodyBaseToJSONTyped(json, false);
+export function ServiceBodyBaseToJSON(value?: ServiceBodyBase | null): any {
+    return ServiceBodyBaseToJSONTyped(value, false);
 }
 
 export function ServiceBodyBaseToJSONTyped(value?: ServiceBodyBase | null, ignoreDiscriminator: boolean = false): any {

@@ -22,23 +22,23 @@ export interface GeocodeResponse {
     /**
      * 
      */
-    latitude?: number;
+    latitude?: number | undefined;
     /**
      * 
      */
-    longitude?: number;
+    longitude?: number | undefined;
     /**
      * 
      */
-    county?: string;
+    county?: string | undefined;
     /**
      * 
      */
-    zipCode?: string;
+    zipCode?: string | undefined;
     /**
      * 
      */
-    formattedAddress?: string;
+    formattedAddress?: string | undefined;
 }
 
 /**
@@ -66,8 +66,8 @@ export function GeocodeResponseFromJSONTyped(json: any, ignoreDiscriminator: boo
     };
 }
 
-export function GeocodeResponseToJSON(json: any): GeocodeResponse {
-    return GeocodeResponseToJSONTyped(json, false);
+export function GeocodeResponseToJSON(value?: GeocodeResponse | null): any {
+    return GeocodeResponseToJSONTyped(value, false);
 }
 
 export function GeocodeResponseToJSONTyped(value?: GeocodeResponse | null, ignoreDiscriminator: boolean = false): any {

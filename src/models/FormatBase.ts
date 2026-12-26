@@ -30,15 +30,15 @@ export interface FormatBase {
     /**
      * 
      */
-    worldId?: string;
+    worldId?: string | undefined;
     /**
      * 
      */
-    type?: string;
+    type?: string | undefined;
     /**
      * 
      */
-    translations?: Array<FormatTranslation>;
+    translations?: Array<FormatTranslation> | undefined;
 }
 
 /**
@@ -64,8 +64,8 @@ export function FormatBaseFromJSONTyped(json: any, ignoreDiscriminator: boolean)
     };
 }
 
-export function FormatBaseToJSON(json: any): FormatBase {
-    return FormatBaseToJSONTyped(json, false);
+export function FormatBaseToJSON(value?: FormatBase | null): any {
+    return FormatBaseToJSONTyped(value, false);
 }
 
 export function FormatBaseToJSONTyped(value?: FormatBase | null, ignoreDiscriminator: boolean = false): any {

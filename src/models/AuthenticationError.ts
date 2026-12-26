@@ -47,8 +47,8 @@ export function AuthenticationErrorFromJSONTyped(json: any, ignoreDiscriminator:
     };
 }
 
-export function AuthenticationErrorToJSON(json: any): AuthenticationError {
-    return AuthenticationErrorToJSONTyped(json, false);
+export function AuthenticationErrorToJSON(value?: AuthenticationError | null): any {
+    return AuthenticationErrorToJSONTyped(value, false);
 }
 
 export function AuthenticationErrorToJSONTyped(value?: AuthenticationError | null, ignoreDiscriminator: boolean = false): any {

@@ -113,8 +113,8 @@ export function ServiceBodyFromJSONTyped(json: any, ignoreDiscriminator: boolean
     };
 }
 
-export function ServiceBodyToJSON(json: any): ServiceBody {
-    return ServiceBodyToJSONTyped(json, false);
+export function ServiceBodyToJSON(value?: ServiceBody | null): any {
+    return ServiceBodyToJSONTyped(value, false);
 }
 
 export function ServiceBodyToJSONTyped(value?: ServiceBody | null, ignoreDiscriminator: boolean = false): any {

@@ -22,27 +22,27 @@ export interface UserBase {
     /**
      * 
      */
-    username?: string;
+    username?: string | undefined;
     /**
      * 
      */
-    type?: string;
+    type?: string | undefined;
     /**
      * 
      */
-    displayName?: string;
+    displayName?: string | undefined;
     /**
      * 
      */
-    description?: string;
+    description?: string | undefined;
     /**
      * 
      */
-    email?: string;
+    email?: string | undefined;
     /**
      * 
      */
-    ownerId?: number;
+    ownerId?: number | undefined;
 }
 
 /**
@@ -71,8 +71,8 @@ export function UserBaseFromJSONTyped(json: any, ignoreDiscriminator: boolean): 
     };
 }
 
-export function UserBaseToJSON(json: any): UserBase {
-    return UserBaseToJSONTyped(json, false);
+export function UserBaseToJSON(value?: UserBase | null): any {
+    return UserBaseToJSONTyped(value, false);
 }
 
 export function UserBaseToJSONTyped(value?: UserBase | null, ignoreDiscriminator: boolean = false): any {

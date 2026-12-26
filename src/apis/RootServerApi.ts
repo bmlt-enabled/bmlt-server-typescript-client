@@ -159,6 +159,11 @@ import {
     TokenCredentialsToJSON,
 } from '../models/TokenCredentials';
 import {
+    type TooManyRequestsError,
+    TooManyRequestsErrorFromJSON,
+    TooManyRequestsErrorToJSON,
+} from '../models/TooManyRequestsError';
+import {
     type User,
     UserFromJSON,
     UserToJSON,
@@ -248,7 +253,7 @@ export interface DeleteServiceBodyRequest {
     /**
      * Force deletion of service body and all associated meetings
      */
-    force?: DeleteServiceBodyForceEnum;
+    force?: DeleteServiceBodyForceEnum | undefined;
 }
 
 export interface DeleteUserRequest {
@@ -290,19 +295,19 @@ export interface GetMeetingsRequest {
     /**
      * comma delimited meeting ids
      */
-    meetingIds?: string;
+    meetingIds?: string | undefined;
     /**
      * comma delimited day ids between 0-6
      */
-    days?: string;
+    days?: string | undefined;
     /**
      * comma delimited service body ids
      */
-    serviceBodyIds?: string;
+    serviceBodyIds?: string | undefined;
     /**
      * string
      */
-    searchString?: string;
+    searchString?: string | undefined;
 }
 
 export interface GetRootServerRequest {
@@ -367,7 +372,7 @@ export interface PatchMeetingRequest {
     /**
      * specify true to skip venue type location validation
      */
-    skipVenueTypeLocationValidation?: boolean;
+    skipVenueTypeLocationValidation?: boolean | undefined;
 }
 
 export interface PatchServiceBodyRequest {

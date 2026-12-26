@@ -73,8 +73,8 @@ export function FormatFromJSONTyped(json: any, ignoreDiscriminator: boolean): Fo
     };
 }
 
-export function FormatToJSON(json: any): Format {
-    return FormatToJSONTyped(json, false);
+export function FormatToJSON(value?: Format | null): any {
+    return FormatToJSONTyped(value, false);
 }
 
 export function FormatToJSONTyped(value?: Format | null, ignoreDiscriminator: boolean = false): any {

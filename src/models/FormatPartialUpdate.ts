@@ -30,15 +30,15 @@ export interface FormatPartialUpdate {
     /**
      * 
      */
-    worldId?: string;
+    worldId?: string | undefined;
     /**
      * 
      */
-    type?: string;
+    type?: string | undefined;
     /**
      * 
      */
-    translations?: Array<FormatTranslation>;
+    translations?: Array<FormatTranslation> | undefined;
 }
 
 /**
@@ -64,8 +64,8 @@ export function FormatPartialUpdateFromJSONTyped(json: any, ignoreDiscriminator:
     };
 }
 
-export function FormatPartialUpdateToJSON(json: any): FormatPartialUpdate {
-    return FormatPartialUpdateToJSONTyped(json, false);
+export function FormatPartialUpdateToJSON(value?: FormatPartialUpdate | null): any {
+    return FormatPartialUpdateToJSONTyped(value, false);
 }
 
 export function FormatPartialUpdateToJSONTyped(value?: FormatPartialUpdate | null, ignoreDiscriminator: boolean = false): any {

@@ -22,99 +22,99 @@ export interface SettingsBase {
     /**
      * 
      */
-    googleApiKey?: string;
+    googleApiKey?: string | undefined;
     /**
      * 
      */
-    geocodingProvider?: string;
+    geocodingProvider?: string | undefined;
     /**
      * 
      */
-    geoApiKey?: string;
+    geoApiKey?: string | undefined;
     /**
      * 
      */
-    changeDepthForMeetings?: number;
+    changeDepthForMeetings?: number | undefined;
     /**
      * 
      */
-    defaultSortKey?: string | null;
+    defaultSortKey?: string | null | undefined;
     /**
      * 
      */
-    language?: string;
+    language?: string | undefined;
     /**
      * 
      */
-    defaultDurationTime?: string;
+    defaultDurationTime?: string | undefined;
     /**
      * 
      */
-    regionBias?: string;
+    regionBias?: string | undefined;
     /**
      * 
      */
-    distanceUnits?: string;
+    distanceUnits?: string | undefined;
     /**
      * 
      */
-    meetingStatesAndProvinces?: Array<string>;
+    meetingStatesAndProvinces?: Array<string> | undefined;
     /**
      * 
      */
-    meetingCountiesAndSubProvinces?: Array<string>;
+    meetingCountiesAndSubProvinces?: Array<string> | undefined;
     /**
      * 
      */
-    searchSpecMapCenterLongitude?: number;
+    searchSpecMapCenterLongitude?: number | undefined;
     /**
      * 
      */
-    searchSpecMapCenterLatitude?: number;
+    searchSpecMapCenterLatitude?: number | undefined;
     /**
      * 
      */
-    searchSpecMapCenterZoom?: number;
+    searchSpecMapCenterZoom?: number | undefined;
     /**
      * 
      */
-    numberOfMeetingsForAuto?: number;
+    numberOfMeetingsForAuto?: number | undefined;
     /**
      * 
      */
-    autoGeocodingEnabled?: boolean;
+    autoGeocodingEnabled?: boolean | undefined;
     /**
      * 
      */
-    countyAutoGeocodingEnabled?: boolean;
+    countyAutoGeocodingEnabled?: boolean | undefined;
     /**
      * 
      */
-    zipAutoGeocodingEnabled?: boolean;
+    zipAutoGeocodingEnabled?: boolean | undefined;
     /**
      * 
      */
-    defaultClosedStatus?: boolean;
+    defaultClosedStatus?: boolean | undefined;
     /**
      * 
      */
-    enableLanguageSelector?: boolean;
+    enableLanguageSelector?: boolean | undefined;
     /**
      * 
      */
-    includeServiceBodyEmailInSemantic?: boolean;
+    includeServiceBodyEmailInSemantic?: boolean | undefined;
     /**
      * 
      */
-    bmltTitle?: string;
+    bmltTitle?: string | undefined;
     /**
      * 
      */
-    bmltNotice?: string;
+    bmltNotice?: string | undefined;
     /**
      * 
      */
-    formatLangNames?: object;
+    formatLangNames?: object | undefined;
 }
 
 /**
@@ -161,8 +161,8 @@ export function SettingsBaseFromJSONTyped(json: any, ignoreDiscriminator: boolea
     };
 }
 
-export function SettingsBaseToJSON(json: any): SettingsBase {
-    return SettingsBaseToJSONTyped(json, false);
+export function SettingsBaseToJSON(value?: SettingsBase | null): any {
+    return SettingsBaseToJSONTyped(value, false);
 }
 
 export function SettingsBaseToJSONTyped(value?: SettingsBase | null, ignoreDiscriminator: boolean = false): any {

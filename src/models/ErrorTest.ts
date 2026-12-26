@@ -22,15 +22,15 @@ export interface ErrorTest {
     /**
      * 
      */
-    arbitraryString?: string;
+    arbitraryString?: string | undefined;
     /**
      * 
      */
-    arbitraryInt?: number;
+    arbitraryInt?: number | undefined;
     /**
      * 
      */
-    forceServerError?: boolean;
+    forceServerError?: boolean | undefined;
 }
 
 /**
@@ -56,8 +56,8 @@ export function ErrorTestFromJSONTyped(json: any, ignoreDiscriminator: boolean):
     };
 }
 
-export function ErrorTestToJSON(json: any): ErrorTest {
-    return ErrorTestToJSONTyped(json, false);
+export function ErrorTestToJSON(value?: ErrorTest | null): any {
+    return ErrorTestToJSONTyped(value, false);
 }
 
 export function ErrorTestToJSONTyped(value?: ErrorTest | null, ignoreDiscriminator: boolean = false): any {

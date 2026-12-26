@@ -22,31 +22,31 @@ export interface UserPartialUpdate {
     /**
      * 
      */
-    username?: string;
+    username?: string | undefined;
     /**
      * 
      */
-    type?: string;
+    type?: string | undefined;
     /**
      * 
      */
-    displayName?: string;
+    displayName?: string | undefined;
     /**
      * 
      */
-    description?: string;
+    description?: string | undefined;
     /**
      * 
      */
-    email?: string;
+    email?: string | undefined;
     /**
      * 
      */
-    ownerId?: number;
+    ownerId?: number | undefined;
     /**
      * 
      */
-    password?: string;
+    password?: string | undefined;
 }
 
 /**
@@ -76,8 +76,8 @@ export function UserPartialUpdateFromJSONTyped(json: any, ignoreDiscriminator: b
     };
 }
 
-export function UserPartialUpdateToJSON(json: any): UserPartialUpdate {
-    return UserPartialUpdateToJSONTyped(json, false);
+export function UserPartialUpdateToJSON(value?: UserPartialUpdate | null): any {
+    return UserPartialUpdateToJSONTyped(value, false);
 }
 
 export function UserPartialUpdateToJSONTyped(value?: UserPartialUpdate | null, ignoreDiscriminator: boolean = false): any {

@@ -40,6 +40,7 @@ docs/TimeZoneRequest.md
 docs/TimeZoneResponse.md
 docs/Token.md
 docs/TokenCredentials.md
+docs/TooManyRequestsError.md
 docs/User.md
 docs/UserBase.md
 docs/UserCreate.md
@@ -88,6 +89,7 @@ src/models/TimeZoneRequest.ts
 src/models/TimeZoneResponse.ts
 src/models/Token.ts
 src/models/TokenCredentials.ts
+src/models/TooManyRequestsError.ts
 src/models/User.ts
 src/models/UserBase.ts
 src/models/UserCreate.ts

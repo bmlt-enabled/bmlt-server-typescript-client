@@ -34,7 +34,7 @@ export interface MeetingCreate {
     /**
      * 
      */
-    temporarilyVirtual?: boolean;
+    temporarilyVirtual?: boolean | undefined;
     /**
      * 
      */
@@ -50,7 +50,7 @@ export interface MeetingCreate {
     /**
      * 
      */
-    timeZone?: string;
+    timeZone?: string | undefined;
     /**
      * 
      */
@@ -66,11 +66,11 @@ export interface MeetingCreate {
     /**
      * 
      */
-    email?: string;
+    email?: string | undefined;
     /**
      * 
      */
-    worldId?: string;
+    worldId?: string | undefined;
     /**
      * 
      */
@@ -78,99 +78,99 @@ export interface MeetingCreate {
     /**
      * 
      */
-    locationText?: string;
+    locationText?: string | undefined;
     /**
      * 
      */
-    locationInfo?: string;
+    locationInfo?: string | undefined;
     /**
      * 
      */
-    locationStreet?: string;
+    locationStreet?: string | undefined;
     /**
      * 
      */
-    locationNeighborhood?: string;
+    locationNeighborhood?: string | undefined;
     /**
      * 
      */
-    locationCitySubsection?: string;
+    locationCitySubsection?: string | undefined;
     /**
      * 
      */
-    locationMunicipality?: string;
+    locationMunicipality?: string | undefined;
     /**
      * 
      */
-    locationSubProvince?: string;
+    locationSubProvince?: string | undefined;
     /**
      * 
      */
-    locationProvince?: string;
+    locationProvince?: string | undefined;
     /**
      * 
      */
-    locationPostalCode1?: string;
+    locationPostalCode1?: string | undefined;
     /**
      * 
      */
-    locationNation?: string;
+    locationNation?: string | undefined;
     /**
      * 
      */
-    phoneMeetingNumber?: string;
+    phoneMeetingNumber?: string | undefined;
     /**
      * 
      */
-    virtualMeetingLink?: string;
+    virtualMeetingLink?: string | undefined;
     /**
      * 
      */
-    virtualMeetingAdditionalInfo?: string;
+    virtualMeetingAdditionalInfo?: string | undefined;
     /**
      * 
      */
-    contactName1?: string;
+    contactName1?: string | undefined;
     /**
      * 
      */
-    contactName2?: string;
+    contactName2?: string | undefined;
     /**
      * 
      */
-    contactPhone1?: string;
+    contactPhone1?: string | undefined;
     /**
      * 
      */
-    contactPhone2?: string;
+    contactPhone2?: string | undefined;
     /**
      * 
      */
-    contactEmail1?: string;
+    contactEmail1?: string | undefined;
     /**
      * 
      */
-    contactEmail2?: string;
+    contactEmail2?: string | undefined;
     /**
      * 
      */
-    busLines?: string;
+    busLines?: string | undefined;
     /**
      * 
      */
-    trainLines?: string;
+    trainLines?: string | undefined;
     /**
      * 
      */
-    comments?: string;
+    comments?: string | undefined;
     /**
      * 
      */
-    adminNotes?: string;
+    adminNotes?: string | undefined;
     /**
      * 
      */
-    customFields?: { [key: string]: string; };
+    customFields?: { [key: string]: string; } | undefined;
 }
 
 /**
@@ -241,8 +241,8 @@ export function MeetingCreateFromJSONTyped(json: any, ignoreDiscriminator: boole
     };
 }
 
-export function MeetingCreateToJSON(json: any): MeetingCreate {
-    return MeetingCreateToJSONTyped(json, false);
+export function MeetingCreateToJSON(value?: MeetingCreate | null): any {
+    return MeetingCreateToJSONTyped(value, false);
 }
 
 export function MeetingCreateToJSONTyped(value?: MeetingCreate | null, ignoreDiscriminator: boolean = false): any {

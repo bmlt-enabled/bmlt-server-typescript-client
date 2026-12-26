@@ -65,8 +65,8 @@ export function FormatTranslationFromJSONTyped(json: any, ignoreDiscriminator: b
     };
 }
 
-export function FormatTranslationToJSON(json: any): FormatTranslation {
-    return FormatTranslationToJSONTyped(json, false);
+export function FormatTranslationToJSON(value?: FormatTranslation | null): any {
+    return FormatTranslationToJSONTyped(value, false);
 }
 
 export function FormatTranslationToJSONTyped(value?: FormatTranslation | null, ignoreDiscriminator: boolean = false): any {
